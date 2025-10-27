@@ -1,25 +1,40 @@
 ```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.out
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.annot
 
 # Dependencies
-vendor/
-*.mod
-*.sum
+.opam/
+.dune/
+_build/
+esy.lock/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Distribution and build
+dist/
+build/
+_target/
 ```
