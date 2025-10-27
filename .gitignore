@@ -1,26 +1,5 @@
-```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.swo
-*.swp
+(button-shadow-style-7894.css is a source file, so no ignores needed)
 
-# Dependencies
-Pods/
-Carthage/
-.swiftlint.yml
-.xcodeproj/xcuserdata/
-.xcworkspace/xcuserdata/
+```css
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-
-# System files
-.DS_Store
 ```
