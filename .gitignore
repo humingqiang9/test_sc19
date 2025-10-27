@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes, as they are only JavaScript source files (.js) which are legitimate project files that should be tracked in version control.
+```
+# Temporary/Generated Docker Compose files
+docker-compose-*.yml
+```
