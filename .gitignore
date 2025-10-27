@@ -1,4 +1,27 @@
 ```
-# GraphQL schema files are source code - don't ignore them
-# user_schema.graphql should be tracked in version control
+# R-specific build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
+.Rbuildignore
+
+# Compiled files
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+
+# Dependencies and packages
+*.zip
+*.tar.gz
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.Rproj
+.Rproj~
 ```
