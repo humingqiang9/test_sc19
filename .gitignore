@@ -1,3 +1,4 @@
 ```
-*.class
+# XML export files
+student_*.xml
 ```
