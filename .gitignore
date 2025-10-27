@@ -1,4 +1,41 @@
 ```
-# Configuration files
-*.hcl
+# Julia-specific ignores
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jl.dll
+*.jl.dylib
+*.jl.lib
+
+# Build artifacts
+build/
+dist/
+*.so
+*.dylib
+*.dll
+
+# Dependencies
+.julia/
+deps/
+test/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
 ```
