@@ -1,1 +1,24 @@
-Nothing should be ignored based on the provided file changes. The added file `circle_area_738492.f90` is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.plc
+*.o
+*.obj
+
+# Dependencies
+cpan/
+local/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
