@@ -1,1 +1,22 @@
-Nothing should be ignored based on the provided file changes. The added file `square_function_373772.fs` is a source code file that should be tracked in version control.
+```
+# Compiled files
+*.class
+
+# Dependencies
+__pycache__/
+*.pyc
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
