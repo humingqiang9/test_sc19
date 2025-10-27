@@ -1,4 +1,20 @@
 ```
-# Configuration files
-*.toml
+# Puppet-related build artifacts
+*.pp~
+
+# Editor/IDE files
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Backup files
+*~
 ```
