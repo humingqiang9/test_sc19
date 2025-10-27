@@ -1,4 +1,1 @@
-```
-# XML export files
-student_*.xml
-```
+Nothing should be ignored since only a Haskell source file (.hs) was added, which is a source code file and not a build artifact, dependency, or temporary file.
