@@ -2,14 +2,18 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.out
+*.hi
+*.dyn_o
 
 # Dependencies
-vendor/
-
+.stack-work/
+dist/
+cabal-dist/
+.cabal-sandbox/
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Editors
 .vscode/
