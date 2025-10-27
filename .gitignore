@@ -1,16 +1,30 @@
 ```
-# Temporary and backup files
+# Compiled and build artifacts
+*.rs.bk
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+target/
+.cargo/
+Cargo.lock
+
+# Logs and temp files
+*.log
 *.tmp
-*.bak
-*.backup
-*~
+*.swp
 
-# Shell script backups
-*.sh.bak
-*.sh~
+# Editors
+.vscode/
+.idea/
 
-# Environment files
+# Environment
 .env
 .env.local
-.env.
+*.env.*
 ```
