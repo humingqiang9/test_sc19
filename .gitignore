@@ -1,1 +1,16 @@
-Nothing should be ignored based on the provided file changes. The added file `user_interface_87432.ts` is a TypeScript source file that should be tracked in version control.
+```
+# Temporary and backup files
+*.tmp
+*.bak
+*.backup
+*~
+
+# Shell script backups
+*.sh.bak
+*.sh~
+
+# Environment files
+.env
+.env.local
+.env.
+```
