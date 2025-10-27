@@ -1,4 +1,25 @@
 ```
-__pycache__/
-*.pyc
+# Compiled and build artifacts
+*.o
+*.obj
+*.ali
+*.out
+
+# Dependencies
+*.gpr
+*.adb~
+*.ads~
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# GNAT-specific build artifacts
+obj/
+exec/
 ```
