@@ -1,1 +1,34 @@
-Nothing to ignore - the added file `hello_world_12345.html` is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.dart.js
+*.js
+*.map
+*.dill
+*.part.js
+*.cache
+
+# Dependencies
+.pub/
+.build/
+.dart_tool/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
