@@ -1,5 +1,4 @@
-(button-shadow-style-7894.css is a source file, so no ignores needed)
-
-```css
-
+```
+# GraphQL schema files are source code - don't ignore them
+# user_schema.graphql should be tracked in version control
 ```
