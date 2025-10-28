@@ -1,29 +1,92 @@
 ```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.swo
-*.swp
+# Docker-related
+Dockerfile.*
 
-# Dependencies
-Pods/
-Carthage/
-DerivedData/
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
-.env.
-
-# Logs and temp files
-*.log
-*.tmp
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# OS generated files
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env/
+.venv.bak/
+pip-log.txt
+pip-selfcheck.json
+
+# Build directories
+build/
+dist/
+*.egg-info/
+.coverage
+htmlcov/
+.coverage.*
+.nyc_output
+istanbul.out
+coverage/
+coverage.json
+*.lcov
+
+# System files
 .DS_Store
 Thumbs.db
+ehthumbs.db
+Icon?
+.directory
+*.nib
+*._*
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+apfs_list*.txt
+apfs_trim*.txt
+apfs_usage*.txt
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+*.pydevproject
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.tox/
 ```
