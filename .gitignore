@@ -1,10 +1,27 @@
 ```
-# Compiled and build artifacts
-*.css.map
-*.min.css
-*.bundle.css
+# Process output files
+*.txt
+!README.txt
+!LICENSE.txt
+!CHANGELOG.txt
 
-# Temp files
+# PowerShell and shell script artifacts
+*.ps1xml
+*.sh.bak
+*.ps1.bak
+
+# Temporary files
 *.tmp
 *.temp
+*~
+.swp
+.swo
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
