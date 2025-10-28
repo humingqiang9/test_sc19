@@ -1,1 +1,4 @@
-(circle_area_29387.lua)
+```gitignore
+# Temporary script files
+script_*.ps1
+```
