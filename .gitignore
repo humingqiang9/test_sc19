@@ -1,15 +1,4 @@
 ```
-# Terraform files
-*.tf
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
-
-# Temporary/Volatile files
-*$(date*
-*.tmp
-*.temp
+# CI/CD
+.github/
 ```
