@@ -1,4 +1,5 @@
-```
-# Build system
-Makefile_*
-```
+Nothing should be ignored in this case, as the added file `keras_model_98765.py` is a source code file that should be tracked in version control. The file change list contains only a Python source file, which falls under the category of files that should be committed (like `.py`, `.js`, `.java`, `.go`, `.cpp`, `.h`, `.md`, `.txt`, `.json`, `.yml`, `.yaml`, `.toml`, `.cfg`, `.ini`, etc.).
+
+According to rule #6, when the change list contains ONLY source or config files and NO build artifacts, dependencies, or temp files, the output should be EMPTY.
+
+(empty — output nothing)
