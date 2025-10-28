@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list. The only file added is `tasks_list.md` which is a markdown source file and should not be ignored.
+Nothing to output - the added file 'hello_world_function.py' is a source code file and should not be ignored.
