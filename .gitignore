@@ -1,41 +1,10 @@
 ```
-# Julia-specific ignores
-*.ji
-*.jl.c
-*.jl.o
-*.jl.so
-*.jl.dll
-*.jl.dylib
-*.jl.lib
+# VBA files
+*.vba
 
-# Build artifacts
-build/
-dist/
-*.so
-*.dylib
-*.dll
-
-# Dependencies
-.julia/
-deps/
-test/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
+# Backup and temporary VBA files
+*.bak
 *.tmp
-
-# System files
-.DS_Store
-Thumbs.db
+*.~*
+*~
 ```
