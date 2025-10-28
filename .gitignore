@@ -1,26 +1,12 @@
 ```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.swo
-*.swp
-
-# Dependencies
-Pods/
-Carthage/
-.swiftlint.yml
-.xcodeproj/xcuserdata/
-.xcworkspace/xcuserdata/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
+tmp.*
 
-# System files
-.DS_Store
+# JSON files that might be temporary
+*.json
+!*.json  # Allow JSON files unless they're clearly temporary
+
+# API response files
+api_response.json
 ```
