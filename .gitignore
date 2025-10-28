@@ -1,41 +1,23 @@
 ```
-# Julia-specific ignores
-*.ji
-*.jl.c
-*.jl.o
-*.jl.so
-*.jl.dll
-*.jl.dylib
-*.jl.lib
-
-# Build artifacts
-build/
-dist/
-*.so
-*.dylib
-*.dll
+# Compiled and build artifacts
+*.groovy.class
+*.class
 
 # Dependencies
-.julia/
-deps/
-test/
+.gradle/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
-
-# System files
-.DS_Store
-Thumbs.db
 ```
