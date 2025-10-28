@@ -1,1 +1,38 @@
-Nothing needs to be added to .gitignore as the changes only include Python source files (.py) which are source code files that should not be ignored.
+```
+# Compiled and build artifacts
+*.vcd
+*.log
+*.tmp
+*.out
+*.o
+*.obj
+
+# Dependencies
+*.lib
+*.a
+*.so
+*.dll
+*.exe
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+coverage/
+htmlcov/
+*.coverage
+.pytest_cache/
+.mypy_cache/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
