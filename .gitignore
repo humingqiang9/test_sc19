@@ -1,26 +1,8 @@
 ```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.swo
-*.swp
+# Dependency directories
+zig-linux-x86_64-0.13.0/
 
-# Dependencies
-Pods/
-Carthage/
-.swiftlint.yml
-.xcodeproj/xcuserdata/
-.xcworkspace/xcuserdata/
+# Compressed files
+*.tar.xz
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-
-# System files
-.DS_Store
 ```
