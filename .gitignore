@@ -1,4 +1,4 @@
 ```
-# Configuration files
-config_*.toml
+# Generated from file changes
+*.thrift
 ```
