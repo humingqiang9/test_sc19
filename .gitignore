@@ -1,24 +1,38 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.smod
-*.out
-
-# Dependencies
-.julia/
-.zig-cache/
+*.pyc
+__pycache__/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# Random/temporary files
-*_$((RANDOM))*
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+.eggs/
 ```
