@@ -1,3 +1,4 @@
-(button-shadow-style-2347.css is a CSS file, which is a source code file, so it should not be added to .gitignore)
-
-(empty)
+```
+# Docker compose files
+docker-compose-*.yml
+```
