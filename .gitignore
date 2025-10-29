@@ -1,29 +1,28 @@
 ```
-# R-specific ignores
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
-.Rprofile
-.Rapp.history
-.Rbuildignore
-# Dependencies
-library/
-# Compiled artifacts
-*.so
+# Zig build artifacts
+zig-cache/
+zig-out/
 *.o
+*.obj
+*.exe
 *.dll
-*.dylib
+*.so
+*.a
+
+# Dependencies
+zig-*/
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
+# Editors
+.vscode/
+.idea/
+
 # Environment
-.Renviron
-.Rprofile
-# RStudio files
-.Rproj.user/
-rsession-*
-# Cache directories
-.cache/
+.env
+.env.local
+*.env.*
 ```
