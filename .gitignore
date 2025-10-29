@@ -1,26 +1,4 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.ali
-*.out
-
-# Dependencies
-build/
-dist/
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
+# XML files
+*.xml
 ```
