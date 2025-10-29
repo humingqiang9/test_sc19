@@ -2,12 +2,6 @@
 # Compiled and build artifacts
 *.pyc
 __pycache__/
-*.o
-*.obj
-
-# Dependencies
-.venv/
-venv/
 
 # Logs and temp files
 *.log
@@ -17,28 +11,25 @@ venv/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
 
 # Python specific
-*.pyc
-__pycache__/
+*.pyo
+*.pyd
 .Python
 *.so
 *.egg-info/
-dist/
-build/
-*.dist-info/
 
-# Selenium specific
-*.log
-*.tmp
+# System files
+.DS_Store
+Thumbs.db
 ```
