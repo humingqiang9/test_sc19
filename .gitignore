@@ -1,31 +1,51 @@
 ```
-# Thrift generated files
-*.thrift.g
-*.thrift.go
-*.thrift.js
-*.thrift.py
-*.thrift.rb
-*.thrift.java
-*.thrift.php
-*.thrift.perl
-*.thrift.cocoa
-*.thrift.csharp
-*.thrift.cpp
-*.thrift.d
-*.thrift.delphi
-*.thrift.erl
-*.thrift.haxe
-*.thrift.html
-*.thrift.js
-*.thrift.json
-*.thrift.lua
-*.thrift.ocaml
-*.thrift.perl
-*.thrift.php
-*.thrift.py
-*.thrift.rb
-*.thrift.rs
-*.thrift.st
-*.thrift.swift
-*.thrift.xml
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+.Pytest_cache/
+.mypy_cache/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
