@@ -1,7 +1,8 @@
 ```
-# Compiled and build artifacts
-*.plc
-*.plx
+# Temporary and backup scripts
+*.sh.bak
+*.sh~
+backup_*
 
 # Logs and temp files
 *.log
