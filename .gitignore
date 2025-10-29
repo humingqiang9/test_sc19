@@ -1,4 +1,49 @@
 ```
-# Configuration files
-config_*.toml
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.synctex
+*.synctex(busy)
+*.auxlock
+
+# TeXstudio
+*.backup
+
+# Texmaker
+*.synctex.gz
+
+# Overleaf
+.overleaf/
+*.run.xml
+
+# Build directories
+build/
+_dist/
+_output/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+\#*\#
+.\#*
 ```
+
+Wait, I need to reconsider this. The input only shows `sample_document.tex` being added, which is a source file. There are no build artifacts, dependency directories, or temporary files in the change list that would indicate this is a LaTeX project with compiled outputs. The file `sample_document.tex` is a source file that should be tracked.
+
+Output: (empty)
