@@ -1,10 +1,3 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Configuration files (if they contain sensitive data)
-config_*.ini
-db_config.ini
+scraped_titles.txt
 ```
