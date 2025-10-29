@@ -1,4 +1,15 @@
 ```
-# Generated from file changes
-*.thrift
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.out
+*.pdf
 ```
