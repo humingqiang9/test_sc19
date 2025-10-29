@@ -1,1 +1,23 @@
-Nothing to output - the added file 'hello_nim.nim' is a source code file and should not be ignored.
+```
+# Temporary shell scripts
+*.sh~
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Backup files
+*~
+```
+
+Wait, let me reconsider. The added files are shell scripts (.sh files) which are source code, not build artifacts. Looking at the file changes again:
+
+- `check_memory.sh` - source script
+- `create_random_memory_script.sh` - source script  
+- `memory_check_JM4Z3vTrhW.sh` - source script
+
+These are all source files, not build artifacts, dependencies, or temp files. No build artifacts or dependency directories are present in the changes.
+
+```
+
+```
