@@ -1,4 +1,1 @@
-```
-# XML export files
-student_*.xml
-```
+Nothing should be ignored based on the provided file changes. The added file `square_function_739.fs` is a source code file that should be tracked in version control.
