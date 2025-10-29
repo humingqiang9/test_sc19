@@ -1,18 +1,8 @@
 ```
-# Compiled and build artifacts
-*.pl~
+# SQL query files (if they are temporary/intermediate)
+*.sql
 
-# Logs and temp files
-*.tmp
-*.swp
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+# If these are generated/temporary files, ignore them
+users_query_*.sql
+yCm5LgkoYE.sql
 ```
