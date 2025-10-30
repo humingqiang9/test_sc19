@@ -1,1 +1,4 @@
-Nothing to ignore - the added file 'GNL8zQERju.jl' is a source code file (.jl extension indicates Julia code) and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Protocol buffer files
+*.proto
+```
