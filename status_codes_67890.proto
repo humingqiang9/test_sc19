@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+package status;
+
+// 定义状态码枚举
+enum StatusCode {
+  // 成功状态
+  SUCCESS = 0;
+  
+  // 客户端错误状态
+  BAD_REQUEST = 400;
+  UNAUTHORIZED = 401;
+  FORBIDDEN = 403;
+  NOT_FOUND = 404;
+  CONFLICT = 409;
+  UNPROCESSABLE_ENTITY = 422;
+  
+  // 服务端错误状态
+  INTERNAL_ERROR = 500;
+  NOT_IMPLEMENTED = 501;
+  BAD_GATEWAY = 502;
+  SERVICE_UNAVAILABLE = 503;
+  GATEWAY_TIMEOUT = 504;
+  
+  // 自定义业务状态
+  INVALID_PARAMETER = 1001;
+  RESOURCE_LIMIT_EXCEEDED = 1002;
+  VALIDATION_FAILED = 1003;
+  AUTHENTICATION_FAILED = 1004;
+  PERMISSION_DENIED = 1005;
+}
