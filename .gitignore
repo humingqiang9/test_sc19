@@ -1,41 +1,27 @@
 ```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
-*.o
-*.obj
-
 # Dependencies
-.Packages/
-.build/
-.swift-version
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+node_modules/
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editors
+# Package manager
+package-lock.json
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# IDE
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Xcode
-*.xcodeproj/
-*.xcworkspace/
-*.playground/
-xcuserdata/
+# OS
+.DS_Store
+Thumbs.db
 ```
