@@ -1,4 +1,4 @@
 ```
-*.tmp
-temp_random_name.txt
+# Configuration files
+*.toml
 ```
