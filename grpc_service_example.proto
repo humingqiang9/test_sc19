@@ -1,0 +1,27 @@
+syntax = "proto3";
+
+package grpc.example;
+
+// Define o serviço gRPC
+service Greeter {
+  // Método de exemplo para saudação
+  rpc SayHello (HelloRequest) returns (HelloReply);
+  // Método de exemplo para saudação múltipla
+  rpc SayHelloManyTimes (HelloRequest) returns (stream HelloReply);
+  // Método de exemplo para enviar múltiplas saudações
+  rpc SayHelloToMany (stream HelloRequest) returns (HelloReply);
+  // Método de exemplo para troca bidirecional
+  rpc SayHelloBidi (stream HelloRequest) returns (stream HelloReply);
+}
+
+// Mensagem de solicitação
+message HelloRequest {
+  string name = 1;
+  int32 count = 2;
+}
+
+// Mensagem de resposta
+message HelloReply {
+  string message = 1;
+  int64 timestamp = 2;
+}
