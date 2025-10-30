@@ -1,5 +1,13 @@
 ```
-# Configuration and deployment files
-*.yaml
-*.yml
+# Elixir specific ignores
+*.beam
+*.ez
+.erlang.cookie
+.eunit
+.coverage
+.cover
+_*
+tmp/
+deps/
+_build/
 ```
