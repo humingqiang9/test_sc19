@@ -1,27 +1,9 @@
+```graphql
+# GraphQL files are source code - don't ignore them
+# ly6drusxnofy.graphql
+# user_orders_query.graphql
 ```
-# Compiled and build artifacts
-*.ji
-*.o
-*.obj
-*.out
 
-# Dependencies
-.julia/
-.julia-*/
-__pycache__/
-*.pyc
+Wait, I need to reconsider this. The added files are GraphQL files, which are source code files, not build artifacts or temporary files. According to rule #6, if the change list contains only source or config files (which includes `.graphql` files), I should output an empty .gitignore.
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+(empty - output nothing)
