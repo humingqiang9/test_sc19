@@ -1,4 +1,1493 @@
 ```
-# GraphQL artifacts
-*.graphql
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+dist/
+build/
+target/
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compression
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+.Python
+*.egg-info/
+.eggs/
+.mypy_cache/
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Node.js specific
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+dist/
+build/
+.nyc_output/
+coverage/
+*.lcov
+
+# Java specific
+*.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+build/
+out/
+
+# C/C++ specific
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.out
+*.obj
+*.i
+*.ii
+*.s
+*.mod
+*.smod
+*.ko
+*.ilk
+*.pdb
+*.lib
+*.lst
+
+# Go specific
+*.o
+*.a
+*.so
+*.exe
+*.test
+*.prof
+vendor/
+Godeps/
+
+# Rust specific
+target/
+*.o
+*.a
+*.so
+*.dll
+*.exe
+
+# Ruby specific
+*.gem
+*.rbc
+.bundle/
+.coverage
+ InstalledFiles
+_yardoc/
+{.rb,.py,.js,.coffee,.litcoffee,.md,.txt,.json,.yml,.yaml,.toml,.cfg,.ini}*
+lib/bundler/man/
+# for a library or gem, you might want to ignore these files since the code is
+# intended to run in multiple environments; otherwise, check them in:
+# Gemfile.lock
+# .ruby-version
+# .ruby-gemset
+
+# .NET specific
+*.exe
+*.dll
+*.nupkg
+*.msi
+*.msp
+*.msm
+bin/
+obj/
+Debug/
+Release/
+packages/
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+.vscode/
+
+# Visual Studio Code
+.vscode/
+
+# Visual Studio
+*.sln
+*.csproj
+*.vbproj
+*.user
+*.userosscache
+*.suo
+*.cache
+*.ilk
+*.meta
+*.obj
+*.iobj
+*.ipdb
+*.pdb
+*.i
+*.ii
+*.aps
+*.res
+*.resx
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.rsp
+*.pgc
+*.pgd
+*.gif
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.ico
+*.cur
+*.ani
+*.log
+*.bak
+*.old
+*.orig
+*.gen
+*.bin
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dll
+*.exe
+*.o
+*.a
+*.lib
+*.obj
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+.vscode/
+
+# JetBrains Rider, IntelliJ, WebStorm, PhpStorm, PyCharm
+.idea/
+
+# Eclipse
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~
+.project
+.classpath
+.settings/
+.loadpath
+.recommenders
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Code::Blocks
+*.depend
+*.layout
+*.cbp
+*.workspace
+*.layout
+*.depend
+
+# Dev-C++
+*.dev
+
+# Qt Creator
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.moc
+*.moc.cpp
+*.qm
+*.prl
+*.pri
+*.prf
+*.moc.cpp
+*.moc
+*.qm
+*.prl
+*.pri
+*.prf
+
+# CLion
+cmake-build-*/
+
+# Sublime Text
+*.sublime-workspace
+*.sublimetext
+*.suo
+*.sln
+*.user
+*.userosscache
+*.sln.docstates
+*.un~
+*.swp
+*.swo
+*~
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+syntax/
+*.un~
+Session.vim
+.netrwhist
+*.swp
+*.swo
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+# Org-mode
+*.org-id-locations
+*_archive
+# GDB
+.gdb_history
+# IDO
+ido.last
+# flx
+.flx-cache
+# eshell
+eshell/history
+eshell/lastdir
+# vcs-checkout
+*.elc
+.vc-revision-cmd
+# project specific
+projectile-bookmarks.eld
+ede-projects.el
+project.el
+elpa/
+eln-cache/
+.abbrev_defs
+.cask/
+eln-cache/
+
+# Atom
+.atom/
+
+# BBEdit
+*-bbeditproject
+*-bbeditproject/
+*-bbeditproject.xml
+*-bbeditproject.xml/
+
+# Code::Blocks
+*.depend
+*.layout
+*.cbp
+*.workspace
+*.layout
+*.depend
+
+# KDevelop4
+*.kdev4
+*.kdev4/
+
+# Kate
+*.kate-swp
+*.kate-swp/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# CodeLite
+*.user
+*.swo
+*.swp
+*.tmp
+*.log
+.codelite/
+.session
+*.layout
+
+# Qt Creator
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.moc
+*.moc.cpp
+*.qm
+*.prl
+*.pri
+*.prf
+*.moc.cpp
+*.moc
+*.qm
+*.prl
+*.pri
+*.prf
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+syntax/
+*.un~
+Session.vim
+.netrwhist
+*.swp
+*.swo
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+# Org-mode
+*.org-id-locations
+*_archive
+# GDB
+.gdb_history
+# IDO
+ido.last
+# flx
+.flx-cache
+# eshell
+eshell/history
+eshell/lastdir
+# vcs-checkout
+*.elc
+.vc-revision-cmd
+# project specific
+projectile-bookmarks.eld
+ede-projects.el
+project.el
+elpa/
+eln-cache/
+.abbrev_defs
+.cask/
+eln-cache/
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserdatad/
+*.xccheckout
+*.playground/
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Android Studio
+*.iml
+*.ipr
+*.iws
+*.suo
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.gradle/
+build/
+local.properties
+.settings/
+.loadpath
+.recommenders
+captures/
+*.mov
+*.mp4
+*.avi
+*.wmv
+*.flv
+*.swf
+*.mkv
+*.m4v
+*.3gp
+*.3g2
+*.mng
+*.asf
+*.asx
+*.ogv
+*.webm
+*.mov
+*.mp4
+*.avi
+*.wmv
+*.flv
+*.swf
+*.mkv
+*.m4v
+*.3gp
+*.3g2
+*.mng
+*.asf
+*.asx
+*.ogv
+*.webm
+
+# AppCode
+*.iml
+*.ipr
+*.iws
+*.suo
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.idea/
+*.hprof
+.DS_Store
+Thumbs.db
+.gradle/
+build/
+local.properties
+.settings/
+.loadpath
+.recommenders
+captures/
+*.mov
+*.mp4
+*.avi
+*.wmv
+*.flv
+*.swf
+*.mkv
+*.m4v
+*.3gp
+*.3g2
+*.mng
+*.asf
+*.asx
+*.ogv
+*.webm
+*.mov
+*.mp4
+*.avi
+*.wmv
+*.flv
+*.swf
+*.mkv
+*.m4v
+*.3gp
+*.3g2
+*.mng
+*.asf
+*.asx
+*.ogv
+*.webm
+
+# CLion
+*.iml
+*.ipr
+*.iws
+*.suo
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.idea/
+*.hprof
+.DS_Store
+Thumbs.db
+.gradle/
+build/
+cmake-build-*/
+CMakeLists.txt.user
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+ninja_log.txt
+.ninja_log
+.ninja_deps
+*.cmake
+*.a
+*.dylib
+*.so
+*.dll
+*.exe
+*.o
+*.obj
+*.lib
+*.ilk
+*.pdb
+*.exp
+*.iobj
+*.ipdb
+*.tpf
+*.tlog
+*.ilk
+*.pdb
+*.exp
+*.iobj
+*.ipdb
+*.tpf
+*.tlog
+*.ilk
+*.pdb
+*.exp
+*.iobj
+*.ipdb
+*.tpf
+*.tlog
+
+# GoLand
+*.iml
+*.ipr
+*.iws
+*.suo
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.idea/
+*.hprof
+.DS_Store
+Thumbs.db
+.gradle/
+build/
+out/
+*.exe
+*.dll
+*.so
+*.dylib
+*.out
+*.o
+*.a
+*.obj
+*.lib
+*.ilk
+*.pdb
+*.exp
+*.iobj
+*.ipdb
+*.tpf
+*.tlog
+
+# PhpStorm
+*.iml
+*.ipr
+*.iws
+*.suo
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.idea/
+*.hprof
+.DS_Store
+Thumbs.db
+.gradle/
+build/
+*.war
+*.jar
+*.ear
+*.tar.gz
+*.tgz
+*.zip
+*.rar
+*.7z
+*.bz2
+*.xz
+*.z
+*.Z
+*.tar
+*.gz
+*.bz
+*.bzip
+*.bzip2
+*.lzma
+*.lz
+*.lzo
+*.xz
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+*.tar.lz4
+*.tar.lzma
+*.tar.lzo
+*.tar.bz
+*.tar.lz
+*.tar.lzma
+*.tar.lzo
+*.tar.bz
+*.tar.lz
+
+# PyCharm
+*.iml
+*.ipr
+*.iws
+*.suo
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.idea/
+*.hprof
+.DS_Store
+Thumbs.db
+.gradle/
+build/
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+.Python
+*.egg-info/
+.eggs/
+.mypy_cache/
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+.Python
+*.egg-info/
+.eggs/
+.mypy_cache/
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+
+# RubyMine
+*.iml
+*.ipr
+*.iws
+*.suo
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.idea/
+*.hprof
+.DS_Store
+Thumbs.db
+.gradle/
+build/
+*.gem
+*.rbc
+.bundle/
+.coverage
+ InstalledFiles
+_yardoc/
+{.rb,.py,.js,.coffee,.litcoffee,.md,.txt,.json,.yml,.yaml,.toml,.cfg,.ini}*
+lib/bundler/man/
+# for a library or gem, you might want to ignore these files since the code is
+# intended to run in multiple environments; otherwise, check them in:
+# Gemfile.lock
+# .ruby-version
+# .ruby-gemset
+
+# WebStorm
+*.iml
+*.ipr
+*.iws
+*.suo
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.idea/
+*.hprof
+.DS_Store
+Thumbs.db
+.gradle/
+build/
+*.js.map
+*.js.map.*
+*.min.js
+*.min.js.map
+*.min.css
+*.min.css.map
+*.css.map
+*.css.map.*
+*.html.gz
+*.html.br
+*.js.gz
+*.js.br
+*.css.gz
+*.css.br
+*.json.gz
+*.json.br
+*.xml.gz
+*.xml.br
+*.txt.gz
+*.txt.br
+*.log.gz
+*.log.br
+*.gz
+*.br
+
+# Ruby
+*.gem
+*.rbc
+.bundle/
+.coverage
+ InstalledFiles
+_yardoc/
+{.rb,.py,.js,.coffee,.litcoffee,.md,.txt,.json,.yml,.yaml,.toml,.cfg,.ini}*
+lib/bundler/man/
+# for a library or gem, you might want to ignore these files since the code is
+# intended to run in multiple environments; otherwise, check them in:
+# Gemfile.lock
+# .ruby-version
+# .ruby-gemset
+
+# Rails
+*.gem
+*.rbc
+.bundle/
+.coverage
+ InstalledFiles
+_yardoc/
+{.rb,.py,.js,.coffee,.litcoffee,.md,.txt,.json,.yml,.yaml,.toml,.cfg,.ini}*
+lib/bundler/man/
+# for a library or gem, you might want to ignore these files since the code is
+# intended to run in multiple environments; otherwise, check them in:
+# Gemfile.lock
+# .ruby-version
+# .ruby-gemset
+db/schema.rb
+db/structure.sql
+log/
+tmp/
+.rspec
+Guardfile
+Rakefile
+README.md
+Gemfile
+Gemfile.lock
+config.ru
+public/system/
+public/uploads/
+public/pictures/
+public/images/
+public/assets/
+public/javascripts/
+public/stylesheets/
+public/vendor/
+public/lib/
+public/libs/
+public/bower_components/
+public/node_modules/
+public/dist/
+public/build/
+public/target/
+public/coverage/
+public/htmlcov/
+public/.nyc_output/
+public/nyc_output/
+public/coverage/
+public/htmlcov/
+public/.nyc_output/
+public/nyc_output/
+
+# Django
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+.Python
+*.egg-info/
+.eggs/
+.mypy_cache/
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+.Python
+*.egg-info/
+.eggs/
+.mypy_cache/
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+*.sqlite3
+*.sqlite3-journal
+media/
+staticfiles/
+.env
+.env.local
+.env.*
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.idea/
+.vscode/
+.vs/
+nbproject/
+.settings/
+.metadata
+bin/
+obj/
+Debug/
+Release/
+packages/
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+.vscode/
+
+# Flask
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+.Python
+*.egg-info/
+.eggs/
+.mypy_cache/
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+.Python
+*.egg-info/
+.eggs/
+.mypy_cache/
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+*.sqlite3
+*.sqlite3-journal
+.env
+.env.local
+.env.*
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.idea/
+.vscode/
+.vs/
+nbproject/
+.settings/
+.metadata
+bin/
+obj/
+Debug/
+Release/
+packages/
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+.vscode/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+dist/
+build/
+.nyc_output/
+coverage/
+*.lcov
+.nyc_output/
+coverage/
+.nyc_output/
+coverage/
+
+# TypeScript
+*.tsbuildinfo
+*.js
+*.js.map
+*.d.ts
+*.d.ts.map
+dist/
+build/
+out/
+lib/
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# JavaScript
+*.js.map
+*.min.js
+*.min.js.map
+*.js.gz
+*.js.br
+*.map
+*.map.*
+dist/
+build/
+out/
+lib/
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# CSS
+*.css.map
+*.min.css
+*.min.css.map
+*.css.gz
+*.css.br
+*.map
+*.map.*
+dist/
+build/
+out/
+lib/
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# HTML
+*.html.gz
+*.html.br
+*.gz
+*.br
+dist/
+build/
+out/
+lib/
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Images (do not ignore)
+# .png
+# .jpg
+# .jpeg
+# .bmp
+# .gif
+# .webm
+# .svg
+# .ico
+# .tiff
+# .tif
+# .psd
+# .xcf
+# .ai
+# .eps
+# .raw
+# .cr2
+# .nef
+# .orf
+# .sr2
+# .webp
+# .avif
+# .heif
+# .heic
+# .jxl
+# .jp2
+# .j2k
+# .jpf
+# .jpx
+# .jpm
+# .mj2
+
+# Videos (do not ignore)
+# .mp4
+# .avi
+# .mov
+# .wmv
+# .flv
+# .webm
+# .mkv
+# .m4v
+# .3gp
+# .3g2
+# .mng
+# .asf
+# .asx
+# .ogv
+
+# Audio (do not ignore)
+# .mp3
+# .wav
+# .flac
+# .aac
+# .ogg
+# .wma
+# .m4a
+# .opus
+# .aiff
+# .au
+# .mid
+# .midi
+# .ra
+# .ram
+# .rm
+# .rmm
+# .rmp
+# .snd
+# .thx
+# .toc
+# .voc
+# .vqf
+# .w64
+# .wax
+# .wma
+# .wmd
+# .wmf
+# .wmx
+# .wv
+# .wvc
+
+# Documents (do not ignore)
+# .pdf
+# .doc
+# .docx
+# .xls
+# .xlsx
+# .ppt
+# .pptx
+# .odt
+# .ods
+# .odp
+# .rtf
+# .txt
+# .md
+# .rst
+# .tex
+# .textile
+# .org
+# .asciidoc
+# .adoc
+# .mdown
+# .markdown
+# .rdoc
+# .pod
+# .creole
+# .mediawiki
+# .wiki
+# .text
+# .asc
+# .ascx
+# .asciidoc
+# .adoc
+# .mdown
+# .markdown
+# .rdoc
+# .pod
+# .creole
+# .mediawiki
+# .wiki
+# .text
+# .asc
+# .ascx
+
+# Config files (do not ignore)
+# .json
+# .yml
+# .yaml
+# .toml
+# .cfg
+# .ini
+# .conf
+# .properties
+# .xml
+# .plist
+# .env
+# .env.local
+# .env.*
+
+# Source code (do not ignore)
+# .py
+# .js
+# .ts
+# .jsx
+# .tsx
+# .java
+# .cpp
+# .c
+# .h
+# .hpp
+# .go
+# .rs
+# .rb
+# .php
+# .html
+# .css
+# .sql
+# .sh
+# .bash
+# .zsh
+# .pl
+# .pm
+# .t
+# .pod
+# .awk
+# .sed
+# .vim
+# .el
+# .clj
+# .cljs
+# .cljc
+# .edn
+# .scala
+# .sc
+# .kt
+# .kts
+# .groovy
+# .gvy
+# .gy
+# .gsh
+# .swift
+# .m
+# .mm
+# .dart
+# .ex
+# .exs
+# .erl
+# .hrl
+# .fs
+# .fsi
+# .fsx
+# .fsscript
+# .lua
+# .pl
+# .pm
+# .t
+# .pod
+# .awk
+# .sed
+# .vim
+# .el
+# .clj
+# .cljs
+# .cljc
+# .edn
+# .scala
+# .sc
+# .kt
+# .kts
+# .groovy
+# .gvy
+# .gy
+# .gsh
+# .swift
+# .m
+# .mm
+# .dart
+# .ex
+# .exs
+# .erl
+# .hrl
+# .fs
+# .fsi
+# .fsx
+# .fsscript
+# .lua
+
+# Other common files to ignore
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+.directory
+*.nfs
+*~
+.~lock.*
+.~*
+*~
+*.tmp
+*.temp
+*.log
+*.bak
+*.backup
+*.swp
+*.swo
+*#
+.#*
+%*%
+._*
+.DS_Store?
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*:*
+*?
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+Thumbs.db
+ehthumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+Thumbs.db
+ehthumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+Thumbs.db
+ehthumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+Thumbs.db
+ehthumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+Thumbs.db
+ehthumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+Thumbs.db
+ehthumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+Thumbs.db
+ehthumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+Thumbs.db
+ehthumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+Thumbs.db
+ehthumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+Thumbs.db
+ehthumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+Thumbs.db
+ehthumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+Thumbs.db
+ehthumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+Thumbs.db
+ehthumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+Thumbs.db
+ehthumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+Thumbs.db
+ehthumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+Thumbs.db
+ehthumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+Thumbs.db
+ehthumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+Thumbs.db
+ehthumbs.db......
 ```
