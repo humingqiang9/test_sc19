@@ -1,34 +1,42 @@
 ```
 # Compiled and build artifacts
-*.dart.js
-*.js
-*.map
-*.dill
-*.part.js
-*.cache
-
-# Dependencies
-.pub/
-.build/
-.dart_tool/
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
 *.swp
+*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# Coverage and test
+.coverage
+coverage/
+htmlcov/
 
-# OS generated files
+# Dependency directories
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.env/
+
+# System files
 .DS_Store
 Thumbs.db
 ```
