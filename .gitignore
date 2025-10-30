@@ -1,4 +1,26 @@
 ```
-# Compiled files
-*.class
+# Configuration and temp files
+*.ini
+*.tmp
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Backup and temp files
+*~
+*.bak
+*.swp
+*.swo
+
+# Random temp files
+*.tmp
+temp/
+tmp/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
