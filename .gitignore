@@ -1,1 +1,36 @@
-Nothing to output - the added files are MATLAB source files (.m) which are source code and should not be ignored.
+```
+# Vue.js/JavaScript project
+node_modules/
+dist/
+build/
+.nuxt/
+.next/
+.vuepress/dist/
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+# Environment
+.env
+.env.local
+.env.*
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+# Logs
+*.log
+# Coverage
+coverage/
+htmlcov/
+.coverage
+# Distribution / packaging
+*.tar
+*.tar.gz
+*.zip
+# System files
+.DS_Store
+Thumbs.db
+```
