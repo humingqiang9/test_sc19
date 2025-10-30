@@ -1,39 +1,6 @@
-```gitignore
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-.ENV
-.python-version
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.pytest_cache/
-.mypy_cache/
-.hypothesis/
-
-# Selenium
-*.log
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
 ```
+# GraphQL schema files are source code - no need to ignore them
+# pkWfCuyRAh.graphql and user_schema.graphql are source files
+# No build artifacts, dependencies, or temp files detected in changes
+# Output empty since only source files are present
 ```
