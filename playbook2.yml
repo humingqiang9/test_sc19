@@ -1,0 +1,45 @@
+---
+- name: Different ways to define variables and save to random filename
+  hosts: localhost
+  gather_facts: yes
+  vars:
+    # Variables definidas directamente en el playbook
+    direct_var: "Variable definida directamente"
+    
+    # Variables con valores complejos
+    list_var:
+      - element1
+      - element2
+      - element3
+    dict_var:
+      key1: value1
+      key2: value2
+      
+  vars_files:
+    - ./vars_file.yml  # Variables desde un archivo externo
+
+  tasks:
+    - name: Define variable con set_fact (en tiempo de ejecución)
+      set_fact:
+        runtime_var: "Esta variable se define en tiempo de ejecución"
+        random_filename: "/tmp/ansible_vars_{{ 100000 | random }}.txt"
+
+    - name: Define variable con register (desde la salida de un comando)
+      shell: echo "Resultado de un comando"
+      register: command_result
+
+    - name: Save all variables to file with random name
+      copy:
+        content: |
+          Direct variable: {{ direct_var }}
+          List variable: {{ list_var | to_nice_yaml }}
+          Dict variable: {{ dict_var | to_nice_yaml }}
+          External vars: {{ external_var | default('No definida') }}
+          Runtime variable: {{ runtime_var }}
+          Command result: {{ command_result.stdout }}
+        dest: "{{ random_filename }}"
+      register: file_result
+
+    - name: Display the generated filename
+      debug:
+        msg: "Variables saved to: {{ random_filename }}"
