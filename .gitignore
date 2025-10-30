@@ -1,1 +1,18 @@
-Nothing to ignore - the added file 'add_numbers_19039.lua' is a source code file and should not be added to .gitignore.
+```
+# Build artifacts
+*.groovy
+build/
+target/
+
+# Dependencies
+.gradle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+```
