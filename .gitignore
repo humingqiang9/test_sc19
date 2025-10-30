@@ -1,10 +1,17 @@
 ```
-# VBA files
-*.vba
+# Compiled and build artifacts
+*.pl~
 
-# Backup and temporary VBA files
-*.bak
+# Logs and temp files
 *.tmp
-*.~*
-*~
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
