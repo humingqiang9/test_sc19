@@ -1,4 +1,3 @@
 ```
-# Temporary/Generated Docker Compose files
-docker-compose-*.yml
+*.txt
 ```
