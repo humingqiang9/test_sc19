@@ -1,4 +1,1 @@
-```
-# Configuration files
-*.hcl
-```
+Nothing should be ignored based on the provided file changes. The added files (filter_script.py, qupngtnso5.py, y7a7fzvgkz.py) are all Python source files, which should not be ignored according to the rules.
