@@ -1,1 +1,15 @@
-Nothing should be ignored based on the provided file changes. The added file '826b96b03ac21898.kt' is a source code file (.kt extension indicates Kotlin source code), and there are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+```
