@@ -1,35 +1,5 @@
-```gitignore
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.mex
-*.o
-*.obj
-*.out
+(redis_script_75dec8b5.py is a source file, not a build artifact or dependency, so no .gitignore rules needed)
 
-# Dependencies
-venv/
-.venv/
-.env
-.env.local
-*.env.*
+```python
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Logs
-*.log
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
 ```
