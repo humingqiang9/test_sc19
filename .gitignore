@@ -1,1 +1,28 @@
-Nothing should be ignored based on the provided file changes. The added file `Point_owufoBLD5m.scala` is a source code file that should be tracked in version control.
+```
+# Thrift generated files
+*.thrift.g
+*.thrift.java
+*.thrift.py
+*.thrift.js
+*.thrift.go
+*.thrift.php
+*.thrift.rb
+*.thrift.perl
+*.thrift.cpp
+*.thrift.c
+*.thrift.h
+*.thrift.cs
+*.thrift.d
+*.thrift.st
+*.thrift.erl
+*.thrift.coffee
+*.thrift.scala
+*.thrift.swift
+*.thrift.rs
+*.thrift.dart
+*.thrift.lua
+*.thrift.j
+*.thrift.no_warning
+*.thrift.out
+*.thrift.log
+```
