@@ -1,27 +1,44 @@
 ```
-# Temp files
+# Compiled and build artifacts
+*.ji
+*.o
+*.obj
+*.out
+*.so
+*.dylib
+*.dll
+
+# Dependencies
+.julia/
+julia-*/
+*.julia_packages/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-
-# Logs
-*.log
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# OS
-.DS_Store
-Thumbs.db
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# Compressed files
+# Distribution / packaging
+dist/
+build/
+*.tar.gz
 *.zip
-*.gz
 *.tar
 *.tgz
 *.bz2
@@ -38,8 +55,4 @@ Thumbs.db
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
