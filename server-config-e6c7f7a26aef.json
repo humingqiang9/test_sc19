@@ -1,0 +1,1 @@
+{\n  "server": {\n    "port": 8080,\n    "host": "localhost",\n    "debugMode": true\n  }\n}
