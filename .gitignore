@@ -1,1 +1,21 @@
-Nothing should be ignored based on the provided file changes. The only added file is 'LoginForm.vue', which is a source code file and should not be ignored.
+```
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Random script files (based on detected pattern)
+random_*.ps1
+```
