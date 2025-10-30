@@ -1,1 +1,43 @@
-Nothing needs to be added to .gitignore since the change list contains only a source code file (.swift) and no build artifacts, dependencies, or temporary files.
+```
+# Build artifacts
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dylib
+*.tmp
+
+# Directories
+Binaries/
+Build/
+Saved/
+Intermediate/
+DerivedDataCache/
+Logs/
+
+# Configuration
+*.user
+*.userosscache
+*.sln.docstates
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+```
