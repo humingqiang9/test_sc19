@@ -1,24 +1,3 @@
 ```
-# Compiled and build artifacts
-*.plc
-*.o
-*.obj
-
-# Dependencies
-cpan/
-local/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+SG4p5ZDLdB.txt
 ```
