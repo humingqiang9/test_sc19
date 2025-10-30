@@ -1,0 +1,43 @@
+{
+  "pedido": {
+    "id": 12345,
+    "data": "2023-10-15",
+    "cliente": {
+      "id": 101,
+      "nome": "João Silva",
+      "email": "joao.silva@example.com",
+      "endereco": {
+        "rua": "Rua das Flores",
+        "numero": 123,
+        "bairro": "Centro",
+        "cidade": "São Paulo",
+        "estado": "SP",
+        "cep": "01000-000"
+      }
+    },
+    "itens": [
+      {
+        "id": 1,
+        "produto": {
+          "nome": "Notebook Dell",
+          "categoria": "Eletrônicos",
+          "preco": 3500.00
+        },
+        "quantidade": 1,
+        "subtotal": 3500.00
+      },
+      {
+        "id": 2,
+        "produto": {
+          "nome": "Mouse sem fio",
+          "categoria": "Acessórios",
+          "preco": 80.00
+        },
+        "quantidade": 2,
+        "subtotal": 160.00
+      }
+    ],
+    "total": 3660.00,
+    "status": "processando"
+  }
+}
