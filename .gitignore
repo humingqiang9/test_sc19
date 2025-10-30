@@ -1,5 +1,1 @@
-(person_5f3b9a.rb is a source code file, so no .gitignore rules needed)
-
-```ruby
-
-```
+Nothing needs to be added to .gitignore for this change list. The only file added is `page_2025.html` which appears to be a source HTML file and should not be ignored.
