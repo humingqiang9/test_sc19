@@ -1,1 +1,4 @@
-Nothing needs to be added to .gitignore for this change list. The added file `qlmWWY2xfe.groovy` is a source code file that should be tracked in version control.
+```
+# GraphQL schema files are source code - don't ignore them
+# The added product_schema.graphql should be tracked
+```
