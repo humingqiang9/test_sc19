@@ -1,0 +1,4 @@
+---
+# Variables definidas en un archivo externo
+external_var: "Variable definida en archivo externo"
+another_external_var: "Otra variable externa"
