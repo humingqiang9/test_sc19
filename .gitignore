@@ -1,24 +1,29 @@
 ```
 # Compiled and build artifacts
+*.mex*
 *.o
 *.obj
+*.a
+*.so
+*.dll
+*.exe
 *.out
 
 # Dependencies
-.crystal/
-lib/
-deps/
-
-# Logs and temp files
+*.mat
+*.fig
 *.log
 *.tmp
+
+# Editor/IDE files
 *.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
+*.swo
+*.tmp
 .DS_Store
 Thumbs.db
+
+# MATLAB specific
+*.fig
+*.mat
+*.log
 ```
