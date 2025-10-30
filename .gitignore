@@ -1,26 +1,35 @@
-```
+```gitignore
 # Compiled and build artifacts
 *.pyc
 __pycache__/
+*.mex
 *.o
 *.obj
+*.out
 
 # Dependencies
-.venv/
 venv/
-node_modules/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+.venv/
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python cache
+.mypy_cache/
+.pytest_cache/
 ```
