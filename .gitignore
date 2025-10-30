@@ -1,17 +1,1 @@
-```
-# PowerShell session files
-*.ps1
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-```
+Nothing should be ignored based on the provided file changes. The added file `random_file_map.hs` is a Haskell source file, which should not be ignored.
