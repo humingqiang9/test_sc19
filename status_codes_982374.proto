@@ -1,0 +1,30 @@
+syntax = "proto3";
+
+package status;
+
+// 定义状态码枚举
+enum StatusCode {
+  // 成功状态
+  OK = 0;                    // 成功
+  
+  // 客户端错误状态
+  BAD_REQUEST = 400;         // 请求错误
+  UNAUTHORIZED = 401;        // 未授权
+  FORBIDDEN = 403;           // 禁止访问
+  NOT_FOUND = 404;           // 资源未找到
+  CONFLICT = 409;            // 冲突
+  VALIDATION_ERROR = 422;    // 验证错误
+  
+  // 服务器错误状态
+  INTERNAL_ERROR = 500;      // 内部服务器错误
+  NOT_IMPLEMENTED = 501;     // 未实现
+  BAD_GATEWAY = 502;         // 错误的网关
+  SERVICE_UNAVAILABLE = 503; // 服务不可用
+  GATEWAY_TIMEOUT = 504;     // 网关超时
+  
+  // 自定义业务状态
+  INVALID_TOKEN = 1000;      // 无效令牌
+  EXPIRED_TOKEN = 1001;      // 令牌过期
+  RATE_LIMITED = 1002;       // 请求频率限制
+  MAINTENANCE_MODE = 1003;   // 维护模式
+}
