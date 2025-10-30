@@ -1,1 +1,22 @@
-Nothing should be ignored based on the provided file changes. The added file 'WD2l9mvpAl.jl' is a Julia source code file and should not be ignored.
+```
+# Thrift generated files
+*.thrift.g
+*.thrift.c
+*.thrift.h
+*.thrift.js
+*.thrift.py
+*.thrift.rb
+*.thrift.java
+*.thrift.php
+*.thrift.perl
+*.thrift.cpp
+*.thrift.d
+*.thrift.csharp
+*.thrift.swift
+*.thrift.go
+*.thrift.st
+*.thrift.erl
+*.thrift.rs
+*.thrift.ts
+gen-*/
+```
