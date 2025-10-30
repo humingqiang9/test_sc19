@@ -1,0 +1,61 @@
+query GetUserWithOrders($userId: ID!) {
+  user(id: $userId) {
+    id
+    name
+    email
+    createdAt
+    orders {
+      id
+      orderDate
+      status
+      totalAmount
+      items {
+        productId
+        productName
+        quantity
+        price
+      }
+    }
+  }
+}
+
+# Alternative query to get all users with their orders
+query GetAllUsersWithOrders {
+  users {
+    id
+    name
+    email
+    orders {
+      id
+      orderDate
+      status
+      totalAmount
+    }
+  }
+}
+
+# Query to get a specific user's recent orders
+query GetUserRecentOrders($userId: ID!, $limit: Int) {
+  user(id: $userId) {
+    id
+    name
+    email
+    orders(limit: $limit) {
+      id
+      orderDate
+      status
+      totalAmount
+      items {
+        id
+        name
+        quantity
+        price
+        product {
+          id
+          name
+          description
+        }
+      }
+    }
+  }
+}
