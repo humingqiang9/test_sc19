@@ -1,4 +1,4 @@
 ```
-# SQL query files - assuming these are source files, not ignoring them
-# Only ignoring common artifacts, but no artifacts detected in changes
+# Configuration files
+*.hcl
 ```
