@@ -1,1 +1,4 @@
-(empty)
+```toml
+# Configuration and generated files
+*.toml
+```
