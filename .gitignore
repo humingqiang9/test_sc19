@@ -1,1 +1,29 @@
-(circle_area_12893.lua is a source code file, and there are no build artifacts, dependencies, or temporary files in the changes)
+```
+# Database files
+*.db
+example.db
+
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
