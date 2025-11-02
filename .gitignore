@@ -1,15 +1,19 @@
 ```
-# LaTeX auxiliary files
-*.aux
+# Compiled and build artifacts
+*.pl~
+
+# Logs and temp files
+*.tmp
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
