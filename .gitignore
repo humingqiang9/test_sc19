@@ -1,1 +1,84 @@
-Nothing to ignore - the added file 'add_numbers_19039.lua' is a source code file and should not be added to .gitignore.
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files (if they contain sensitive data)
+*.json
+!server_config.json
+!t6mbnydic3vj.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+ENV/
+.venv/
+env.bak/
+venv.bak/
+
+# Build artifacts
+build/
+dist/
+*.egg
+*.egg-info/
+.installed.cfg
+*.egg-info/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Testing
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# CI/CD
+.github/
+.gitlab/
+
+# Compression
+*.zip
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+
+# System files
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+```
