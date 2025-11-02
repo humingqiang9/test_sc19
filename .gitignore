@@ -1,22 +1,3 @@
-```
-# Thrift generated files
-*.thrift.g
-*.thrift.c
-*.thrift.h
-*.thrift.js
-*.thrift.py
-*.thrift.rb
-*.thrift.java
-*.thrift.php
-*.thrift.perl
-*.thrift.cpp
-*.thrift.d
-*.thrift.csharp
-*.thrift.swift
-*.thrift.go
-*.thrift.st
-*.thrift.erl
-*.thrift.rs
-*.thrift.ts
-gen-*/
-```
+# Puppet files
+*.pp.bak
+*.pp~
