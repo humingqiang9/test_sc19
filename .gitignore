@@ -1,16 +1,15 @@
 ```
 # Compiled and build artifacts
-*.class
+*.pyc
+__pycache__/
 *.o
 *.obj
 *.out
 
 # Dependencies
-lib/
-libs/
-jars/
-target/
-build/
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -25,21 +24,35 @@ build/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
 
 # Coverage
+.coverage
 coverage/
 htmlcov/
-.coverage
 
-# Package managers
-node_modules/
+# Python specific
+*.pyc
 __pycache__/
-*.egg-info/
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Distribution / packaging
+.Python
+*.so
+.PyInstaller/
 dist/
+build/
+*.egg-info/
+.eggs/
+.installed.cfg
+*.egg
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.tox/
+.coverage
+htmlcov/
 ```
