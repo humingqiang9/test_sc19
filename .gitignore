@@ -1,10 +1,6 @@
 ```
-# Compiled and build artifacts
-*.css.map
-*.min.css
-*.bundle.css
-
-# Temp files
-*.tmp
-*.temp
+# Environment files
+.env
+.env.local
+*.env.*
 ```
