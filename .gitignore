@@ -1,7 +1,45 @@
 ```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+
+# Dependencies
+lib/
+libs/
+jars/
+target/
+build/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Package managers
+node_modules/
+__pycache__/
+*.egg-info/
+dist/
 ```
