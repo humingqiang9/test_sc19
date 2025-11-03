@@ -1,1 +1,816 @@
-Nothing should be ignored based on the provided changes. The added file '38hd5qlyvk.py' is a Python source file and should be tracked in the repository. There are no build artifacts, dependencies, or temporary files in the change list that require ignoring.
+```
+# Dependencies
+node_modules/
+
+# Package manager
+package-lock.json
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage*
+.pytest_cache/
+.mypy_cache/
+
+# Build outputs
+dist/
+build/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.class
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Java
+target/
+.gradle/
+*.class
+*.jar
+*.war
+*.ear
+
+# Go
+*.o
+*.a
+*.swp
+
+# C/C++
+*.obj
+*.out
+*.dll
+*.so
+*.a
+
+# Ruby
+*.gem
+*.rbc
+.bundle/
+vendor/bundle/
+
+# Node.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Bower
+bower_components/
+
+# Rails
+*.rbc
+capybara-*.html
+.rspec
+public/system/
+coverage/
+spec/reports/
+spec/examples.txt
+tmp/
+vendor/bundle/
+.bundle/
+.rbenv-vars
+log/
+*.dev.log
+pid/
+
+# R
+.Rproj.user/
+
+# Sass
+.sass-cache/
+
+# Erlang
+.erlang.cookie
+
+# Visual Studio
+*.VC.db
+*.VC.VC.opendb
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+
+# Xcode
+*.xccheckout
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM/
+
+# Android
+*.iml
+.gradle/
+local.properties
+.pro
+.cxx/
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor/
+.idea/assetWizardSettings.xml
+.idea/dictionaries/
+.idea/inspectionProfiles/
+.idea/encodings.xml
+.externalNativeBuild
+.cmake
+
+# Qt
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.moc
+*.moc.cpp
+*.qm
+*.prl
+*.pri
+*.so
+*.so.*
+*.dylib
+*.dll
+*.dll.*
+*.obj
+*.o
+*.a
+*.lib
+*.exe
+*.exe.*
+*.app
+*.app/
+*.app/Contents/
+*.app/Contents/_CodeSignature/
+*.app/Contents/MacOS/
+*.app/Contents/Resources/
+*.app/Contents/Info.plist
+*.app/Contents/PkgInfo
+*.app/Contents/version.plist
+*.app/Contents/Resources/Info.plist
+*.app/Contents/Resources/version.plist
+*.app/Contents/Frameworks/
+*.app/Contents/PlugIns/
+*.app/Contents/Helpers/
+*.app/Contents/MacOS/*
+*.app/Contents/Resources/*
+*.app/Contents/Frameworks/*
+*.app/Contents/PlugIns/*
+*.app/Contents/Helpers/*
+*.app/Contents/_CodeSignature/*
+*.app/Contents/MacOS/*
+*.app/Contents/Resources/*
+*.app/Contents/Frameworks/*
+*.app/Contents/PlugIns/*
+*.app/Contents/Helpers/*
+*.app/Contents/_CodeSignature/*
+
+# Code::Blocks
+*.depend
+*.layout
+*.cbp
+*.workspace
+*.layout
+
+# Dev-C++
+*.dev
+*.devcpp
+
+# Visual Studio Code
+.vscode/tasks.json
+.vscode/launch.json
+.vscode/settings.json
+
+# JetBrains
+*.iml
+*.ipr
+*.iws
+*.jar
+*.swp
+*.swo
+*~
+.idea/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Eclipse
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~
+.project
+.classpath
+.settings/
+.factorypath
+.deployables/
+*.launch
+.cproject
+.svn/
+
+# CDT
+.cproject
+.project
+.settings/
+
+# CodeLite
+*.wsp
+*.project
+.cbp
+.cmake
+cmake_install.cmake
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake-build-*/
+
+# Sublime Text
+*.tmp
+*.swo
+*.swp
+*~
+*.sublime-workspace
+*.sublime-project
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Vim
+*.swp
+*.swo
+*~
+.sw[a-p]
+.lock
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage*
+.pytest_cache/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask
+instance/
+.webassets-cache
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Sage
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+
+# Pyre
+.pyre/
+
+# Jupyter
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# Black
+.black
+
+# Coverage
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask
+instance/
+.webassets-cache
+
+# Scrapy
+.scrapy
+
+# Sphinx
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jython
+*.pyc
+
+# PIP
+*.whl
+
+# Conda
+environment.yml
+environment.yaml
+
+# Anaconda
+anaconda-project.yml
+
+# VirtualEnv
+venv/
+ENV/
+.env/
+.env.bak/
+env.bak/
+
+# PyCharm
+.idea/
+
+# Webpack
+webpack-stats.json
+
+# Node-sass
+.sass-cache/
+
+# PhantomJS
+phantomjs/
+phantomjs-prebuilt/
+
+# Protractor
+results/
+
+# Nightwatch
+reports/
+
+# Jest
+coverage/
+*.log
+
+# Browser-sync
+.browser-sync*
+
+# Grunt
+.grunt
+
+# Bower
+bower_components/
+
+# Gulp
+gulp-cache/
+
+# ESLint
+.eslintcache
+
+# Istanbul
+coverage/
+.nyc_output/
+.nyc*
+
+# Babel
+.babel.json
+
+# TypeScript
+*.tsbuildinfo
+dist/
+out/
+
+# CoffeeScript
+coffee/
+*.coffee.md
+
+# PhantomJS
+phantomjs/
+phantomjs-prebuilt/
+
+# Electron
+electron-builder/
+dist-electron/
+
+# NW.js
+nwjs/
+dist-nwjs/
+
+# Cordova
+platforms/
+plugins/
+config.xml
+hooks/
+
+# Ionic
+ionic.config.json
+resources/
+
+# React Native
+node_modules/
+ios/Pods/
+ios/build/
+android/build/
+android/app/build/
+*.apk
+*.aab
+*.ipa
+*.app
+
+# Flutter
+.dart_tool/
+build/
+ios/Flutter/.last_build_id
+ios/Pods/
+ios/Runner.xcworkspace/
+android/.gradle/
+android/app/build/
+android/build/
+*.jks
+*.keystore
+
+# Vue
+dist/
+.node-version
+.nuxt/
+.vuepress/dist
+
+# Angular
+dist/
+.node-version
+.angular/cache/
+
+# Svelte
+.node-version
+.svelte-kit/
+
+# Vite
+.node-version
+dist/
+
+# Next.js
+.node-version
+.next/
+out/
+
+# Nuxt
+.node-version
+.nuxt/
+dist/
+.output/
+
+# Gatsby
+.node-version
+public/
+.cache/
+.gatsby/
+node_modules/
+
+# Remix
+.node-version
+public/build/
+node_modules/
+
+# Expo
+.node-version
+.expo/
+.expo-shared/
+
+# Capacitor
+.node-version
+capacitor.config.json
+capacitor.config.*
+ios/App/
+android/app/
+
+# NativeScript
+node_modules/
+platforms/
+hooks/
+app/*.js
+app/*.ts
+*.ipa
+*.apk
+*.aab
+
+# Weex
+dist/
+
+# Taro
+dist/
+node_modules/
+.npmignore
+
+# NutUI
+dist/
+node_modules/
+
+# uni-app
+node_modules/
+unpackage/
+dist/
+.node-version
+
+# NativeScript
+node_modules/
+platforms/
+hooks/
+app/*.js
+app/*.ts
+*.ipa
+*.apk
+*.aab
+
+# Quasar
+node_modules/
+.quasar/
+dist/
+
+# Nuxt
+.node-version
+.nuxt/
+dist/
+.output/
+
+# Gridsome
+node_modules/
+dist/
+.cache/
+
+# VuePress
+node_modules/
+.vuepress/dist
+.vuepress/.cache
+.vuepress/.temp
+
+# Docusaurus
+node_modules/
+build/
+.docusaurus/
+
+# GitBook
+node_modules/
+_book/
+
+# Hexo
+node_modules/
+public/
+db.json
+*.log
+
+# Jekyll
+node_modules/
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+Gemfile.lock
+
+# Hugo
+node_modules/
+public/
+resources/_gen/
+
+# Middleman
+node_modules/
+build/
+.sass-cache/
+Gemfile.lock
+
+# Git
+.git/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Compressed
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Build artifacts
+dist/
+build/
+target/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.class
+*.pyc
+*.pyo
+*.pyd
+*.o
+
+# Dependencies
+node_modules/
+__pycache__/
+.venv/
+venv/
+pip-wheel-metadata/
+.tox/
+.coverage*
+.pytest_cache/
+.mypy_cache/
+.nyc_output/
+.nyc*
+webpack-stats.json
+.sass-cache/
+.babel.json
+.babelrc
+.babelrc.js
+.babelrc.json
+.babelrc.cjs
+.babelrc.mjs
+.babel.config.js
+.babel.config.json
+.babel.config.cjs
+.babel.config.mjs
+.babel.env.js
+.babel.env.json
+.babel.env.cjs
+.babel.env.mjs
+.babel.settings.js
+.babel.settings.json
+.babel.settings.cjs
+.babel.settings.mjs
+.babelrc.js
+.babelrc.json
+.babelrc.cjs
+.babelrc.mjs
+.babel.config.js
+.babel.config.json
+.babel.config.cjs
+.babel.config.mjs
+.babel.env.js
+.babel.env.json
+.babel.env.cjs
+.babel.env.mjs
+.babel.settings.js
+.babel.settings.json
+.babel.settings.cjs
+.babel.settings.mjs
+```
