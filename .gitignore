@@ -1,1 +1,17 @@
-Nothing needs to be added to .gitignore for this change list. The file `yCJVTpjRhJ.jl` is a Julia source code file, which should be tracked in version control.
+```
+# Compiled and build artifacts
+*.pl~
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
