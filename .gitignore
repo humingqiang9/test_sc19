@@ -1,44 +1,7 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+# GraphQL files
+*.graphql
 
-# Dependencies
-.venv/
-venv/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
-__pycache__/
-.Python
-*.so
-*.egg-info/
-dist/
-build/
-*.dist-info/
-
-# Selenium specific
-*.log
-*.tmp
+# If this is a generated file, ignore it
+90ac70358969d70b.graphql
 ```
