@@ -1,15 +1,1 @@
-```
-# LaTeX auxiliary files
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
-```
+Nothing should be ignored based on the provided file changes. The added files (`filter_closure.groovy`, `sk5iphh3r4nd.groovy`) are source code files that should be tracked in version control.
