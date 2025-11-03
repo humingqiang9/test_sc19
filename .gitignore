@@ -1,58 +1,26 @@
 ```
-# Verilog/VHDL build artifacts
-*.vcd
-*.fst
-*.ghw
-*.vvp
-*.bin
-*.obj
-*.out
-*.log
-*.tmp
-
-# Simulation and synthesis tools
-sim/
-work/
-library/
-*.sdf
-*.sdc
-*.svf
-*.tap
-*.wlf
-
-# Common build artifacts
-build/
-dist/
-target/
+# Compiled and build artifacts
+*.nimble
+*.nims
 *.so
 *.dll
 *.exe
-*.a
-*.lib
+*.out
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-.Python
-.pytest_cache/
-.mypy_cache/
+.nimble/
+nimcache/
 
-# Editors and IDEs
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
 
-# System files
-.DS_Store
-Thumbs.db
-*.log
-
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
