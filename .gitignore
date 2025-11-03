@@ -1,20 +1,21 @@
 ```
-# R-specific build artifacts
-*.Rproj.user/
-.Rhistory
-.RData
-.Rbuildignore
-
-# Compiled files
+# Compiled and build artifacts
+*.class
 *.o
 *.obj
-*.so
-*.dll
+*.out
 *.exe
+*.dll
+*.so
+*.a
 
-# Dependencies and packages
-*.zip
-*.tar.gz
+# Dependencies
+target/
+.mypy_cache/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.pyo
 
 # Logs and temp files
 *.log
@@ -22,6 +23,15 @@
 *.swp
 
 # Editors
-.Rproj
-.Rproj~
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
