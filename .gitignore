@@ -1,4 +1,1 @@
-```yaml
-# Kubernetes and config files
-# (keeping YAML files as they appear to be configuration)
-```
+Nothing should be ignored based on the provided file changes. The added file `plot_multiple_lines.m` is a source code file (MATLAB/Octave script) and should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
