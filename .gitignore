@@ -1,25 +1,43 @@
 ```
-# Compiled and build artifacts
+# Build artifacts
+*.dll
+*.exe
+*.pdb
+*.so
+*.dylib
 *.o
 *.obj
-*.out
+
+# F# specific
+*.fsproj.user
+*.userprefs
+*.suo
+*.user
+
+# Bin and obj directories
+bin/
+obj/
 
 # Dependencies
-.julia/
-.zig-cache/
-target/
+packages/
+.nuget/
+.nuget.packages/
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
