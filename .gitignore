@@ -1,4 +1,35 @@
 ```
-# Generated from file changes
-*.thrift
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
+*.o
+*.obj
+
+# Dependencies
+.jazzy/
+.swiftpm/
+.xcodeproj/
+.xcworkspace/
+xcuserdata/
+DerivedData/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
