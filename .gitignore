@@ -1,1 +1,31 @@
-Nothing to output - the added file 'Get-SystemInfo.ps1' is a source code file and should not be ignored.
+```
+# TypeScript/JavaScript build artifacts
+*.tsbuildinfo
+*.js.map
+*.ts.map
+
+# Compiled files
+*.js
+*.mjs
+*.cjs
+
+# Dependency directories
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+.nyc_output/
+```
