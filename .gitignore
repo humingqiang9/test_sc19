@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file 'ecvpxyncdt.kt' is a Kotlin source file and should not be added to .gitignore.
+(sorted_array_*.txt)
