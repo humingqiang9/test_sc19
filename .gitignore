@@ -1,11 +1,272 @@
 ```
-# HTML files (if generated)
-*.html
-
-# Temp files
-*.tmp
-*.swp
-
-# Logs
-*.log
+# Thrift generated files
+*.thrift.gy
+*.thrift.go
+*.thrift.java
+*.thrift.py
+*.thrift.js
+*.thrift.rb
+*.thrift.php
+*.thrift.perl
+*.thrift.cpp
+*.thrift.c
+*.thrift.h
+*.thrift.scm
+*.thrift.clj
+*.thrift.scala
+*.thrift.st
+*.thrift.erl
+*.thrift.hx
+*.thrift.csharp
+*.thrift.swift
+*.thrift.d
+*.thrift.lua
+*.thrift.rs
+*.thrift.ts
+*.thrift.ex
+*.thrift.fs
+*.thrift.ml
+*.thrift.vb
+*.thrift.pony
+*.thrift.dart
+*.thrift.lua
+*.thrift.r
+*.thrift.cr
+*.thrift.nim
+*.thrift.vala
+*.thrift.vapi
+*.thrift.jl
+*.thrift.exs
+*.thrift.lisp
+*.thrift.f
+*.thrift.fsx
+*.thrift.fs
+*.thrift.ml
+*.thrift.mli
+*.thrift.re
+*.thrift.rei
+*.thrift.bs.js
+*.thrift.bs.js.map
+*.thrift.mjs
+*.thrift.mjs.map
+*.thrift.cjs
+*.thrift.cjs.map
+*.thrift.d.ts
+*.thrift.d.ts.map
+*.thrift.wasm
+*.thrift.wat
+*.thrift.so
+*.thrift.dll
+*.thrift.exe
+*.thrift.o
+*.thrift.a
+*.thrift.lib
+*.thrift.obj
+*.thrift.class
+*.thrift.jar
+*.thrift.war
+*.thrift.ear
+*.thrift.zip
+*.thrift.tar
+*.thrift.gz
+*.thrift.bz2
+*.thrift.xz
+*.thrift.7z
+*.thrift.rar
+*.thrift.deb
+*.thrift.rpm
+*.thrift.pkg
+*.thrift.msi
+*.thrift.app
+*.thrift.dmg
+*.thrift.iso
+*.thrift.img
+*.thrift.vmdk
+*.thrift.vhd
+*.thrift.wim
+*.thrift.sfx
+*.thrift.bin
+*.thrift.out
+*.thrift.elf
+*.thrift.axf
+*.thrift.uf2
+*.thrift.hex
+*.thrift.bin
+*.thrift.ihx
+*.thrift.s19
+*.thrift.mot
+*.thrift.lst
+*.thrift.map
+*.thrift.sym
+*.thrift.trc
+*.thrift.log
+*.thrift.dbg
+*.thrift.pdb
+*.thrift.idb
+*.thrift.nib
+*.thrift.suo
+*.thrift.user
+*.thrift.userosscache
+*.thrift.sln.docstates
+*.thrift.ipch
+*.thrift.iobj
+*.thrift.ilk
+*.thrift.exp
+*.thrift.lib
+*.thrift.tlb
+*.thrift.tli
+*.thrift.tlh
+*.thrift.bsc
+*.thrift.cod
+*.thrift.pch
+*.thrift.natvis
+*.thrift.vc.db
+*.thrift.vc.vcproj
+*.thrift.vcproj
+*.thrift.ncb
+*.thrift.sdf
+*.thrift.opensdf
+*.thrift.userprefs
+*.thrift.vcxproj.user
+*.thrift.vcxproj.filters
+*.thrift.cproject
+*.thrift.project
+*.thrift.launch
+*.thrift.classpath
+*.thrift.project
+*.thrift.settings
+*.thrift.iml
+*.thrift.iws
+*.thrift.ipr
+*.thrift.idea/
+*.thrift.vscode/
+*.thrift.DS_Store
+*.thrift.Thumbs.db
+*.thrift._*
+*.thrift.Spotlight-V100
+*.thrift.Trashes
+*.thrift ehthumbs.db
+*.thrift desktop.ini
+*.thrift .env
+*.thrift .env.local
+*.thrift .env.*
+*.thrift coverage/
+*.thrift htmlcov/
+*.thrift .coverage
+*.thrift __pycache__/
+*.thrift .pytest_cache/
+*.thrift .mypy_cache/
+*.thrift .tox/
+*.thrift .nox/
+*.thrift .coverage.*
+*.thrift .cache/
+*.thrift .gradle/
+*.thrift build/
+*.thrift dist/
+*.thrift target/
+*.thrift node_modules/
+*.thrift venv/
+*.thrift .venv/
+*.thrift .virtualenv/
+*.thrift *.egg-info/
+*.thrift .eggs/
+*.thrift .pyc
+*.thrift .pyo
+*.thrift *.pyc
+*.thrift *.pyo
+*.thrift *.pyd
+*.thrift *.so
+*.thrift *.dll
+*.thrift *.exe
+*.thrift *.out
+*.thrift *.bin
+*.thrift *.o
+*.thrift *.obj
+*.thrift *.a
+*.thrift *.lib
+*.thrift *.class
+*.thrift *.jar
+*.thrift *.war
+*.thrift *.ear
+*.thrift *.swf
+*.thrift *.swc
+*.thrift *.zip
+*.thrift *.tar
+*.thrift *.gz
+*.thrift *.bz2
+*.thrift *.xz
+*.thrift *.7z
+*.thrift *.rar
+*.thrift *.deb
+*.thrift *.rpm
+*.thrift *.pkg
+*.thrift *.msi
+*.thrift *.app
+*.thrift *.dmg
+*.thrift *.iso
+*.thrift *.img
+*.thrift *.vmdk
+*.thrift *.vhd
+*.thrift *.wim
+*.thrift *.sfx
+*.thrift *.bin
+*.thrift *.out
+*.thrift *.elf
+*.thrift *.axf
+*.thrift *.uf2
+*.thrift *.hex
+*.thrift *.bin
+*.thrift *.ihx
+*.thrift *.s19
+*.thrift *.mot
+*.thrift *.lst
+*.thrift *.map
+*.thrift *.sym
+*.thrift *.trc
+*.thrift *.log
+*.thrift *.dbg
+*.thrift *.pdb
+*.thrift *.idb
+*.thrift *.nib
+*.thrift *.suo
+*.thrift *.user
+*.thrift *.userosscache
+*.thrift *.sln.docstates
+*.thrift *.ipch
+*.thrift *.iobj
+*.thrift *.ilk
+*.thrift *.exp
+*.thrift *.tlb
+*.thrift *.tli
+*.thrift *.tlh
+*.thrift *.bsc
+*.thrift *.cod
+*.thrift *.pch
+*.thrift *.natvis
+*.thrift *.vc.db
+*.thrift *.vc.vcproj
+*.thrift *.vcproj
+*.thrift *.ncb
+*.thrift *.sdf
+*.thrift *.opensdf
+*.thrift *.userprefs
+*.thrift *.vcxproj.user
+*.thrift *.vcxproj.filters
+*.thrift *.cproject
+*.thrift *.project
+*.thrift *.launch
+*.thrift *.classpath
+*.thrift *.settings
+*.thrift *.iml
+*.thrift *.iws
+*.thrift *.ipr
+*.thrift .idea/
+*.thrift .vscode/
+*.thrift .DS_Store
+*.thrift Thumbs.db
+*.thrift ._
+*.thrift Spotlight-V100
+*.thrift Trashes
+*.thrift ehthumbs.db
+*.thrift desktop.ini
 ```
