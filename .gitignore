@@ -1,4 +1,78 @@
 ```
-# Compiled and build artifacts
-*.cr
+# Zig toolchain
+zig-*/
+
+# Build artifacts and temporary files
+*.o
+*.obj
+*.out
+*.tmp
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Compressed files
+*.tar.xz
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python cache (if any Python files exist)
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+.ENV
+
+# Node.js
+node_modules/
+
+# Rust (target directory if Rust files exist)
+target/
+
+# Gradle
+.gradle/
+build/
+
+# Temporary and build directories
+tmp/
+temp/
+build/
+dist/
+out/
+
+# Configuration and environment files
+.env
+.env.local
+*.env.*
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# OS generated files
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```
