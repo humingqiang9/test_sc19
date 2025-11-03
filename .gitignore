@@ -1,76 +1,32 @@
 ```
-# Configuration files
-*.env
-*.env.local
-*.env.*
+# Compiled and build artifacts
+*.js.map
+*.js.flow
+*.min.js
+*.bundle.js
 
-# Logs and temporary files
+# Dependencies
+node_modules/
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editor/IDE files
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage reports
+# Coverage and test reports
 coverage/
 htmlcov/
-.coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-.eggs/
-
-# Build directories
-dist/
-build/
-*.egg-info/
-
-# Virtual environments
-venv/
-.venv/
-env/
-.ENV/
-
-# Testing
-.pytest_cache/
-.mypy_cache/
-.coverage
-coverage.xml
-htmlcov/
-
-# Compression files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+*.coverage
+.nyc_output/
 ```
