@@ -25,6 +25,12 @@ venv/
 *.swp
 *.swo
 
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
 # Editors
 .vscode/
 .idea/
@@ -37,12 +43,6 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
 
 # Python specific
 .mypy_cache/
