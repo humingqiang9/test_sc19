@@ -1,1 +1,43 @@
-Nothing should be ignored based on the provided file changes. The added files are Python source files (.py) which should not be ignored.
+```
+# Julia build artifacts and compiled files
+*.ji
+*.so
+*.cache
+
+# Julia installation directory
+julia-*/
+
+# Compressed Julia distribution
+*.tar.gz
+
+# Julia stdlib artifacts (compiled files)
+julia-*/share/julia/compiled/
+julia-*/share/julia/base.cache
+
+# Julia config
+julia-*/share/julia/julia-config.jl
+
+# Test packages and artifacts
+julia-*/share/julia/stdlib/*/test/coverage/
+julia-*/share/julia/stdlib/*/test/resolvedata.tar.gz
+julia-*/share/julia/test/depot/
+
+# Julia test artifacts
+julia-*/share/julia/test/clangsa/.gitignore
+julia-*/share/julia/test/embedding/.gitignore
+julia-*/share/julia/test/gcext/.gitignore
+julia-*/share/julia/test/llvmpasses/.gitignore
+
+# Julia package test artifacts
+julia-*/share/julia/stdlib/*/test/artifacts/
+julia-*/share/julia/stdlib/*/test/binaryplatforms.jl
+julia-*/share/julia/stdlib/*/test/coverage/
+julia-*/share/julia/stdlib/*/test/resolvedata.tar.gz
+
+# Julia package manifests
+julia-*/share/julia/test/TestPkg/Manifest.toml
+julia-*/share/julia/test/manifest/v*/Manifest.toml
+
+# Julia depot files
+julia-*/share/julia/test/depot/packages/
+```
