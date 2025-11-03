@@ -1,28 +1,15 @@
 ```
-# Compiled and build artifacts
-*.js.map
-*.js.gz
-*.js.br
+# R plots and generated files
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.webm
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Distribution and build
-dist/
-build/
-*.min.js
-*.bundle.js
+# R temporary files
+*.Rhistory
+*.RData
+.Rproj.user/
 ```
