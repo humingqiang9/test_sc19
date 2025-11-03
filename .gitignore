@@ -1,43 +1,22 @@
 ```
-# Build artifacts
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-*.pdb
-*.ilk
-*.exp
-*.lib
-*.dylib
+# Compiled and build artifacts
+*.pl~
+
+# Logs and temp files
 *.tmp
-
-# Directories
-Binaries/
-Build/
-Saved/
-Intermediate/
-DerivedDataCache/
-Logs/
-
-# Configuration
-*.user
-*.userosscache
-*.sln.docstates
+*.log
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editor
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS
-.DS_Store
-Thumbs.db
+# Backup files
+*~
+*.bak
+*.swp
 ```
