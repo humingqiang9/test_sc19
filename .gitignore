@@ -1,52 +1,12 @@
 ```
-# Prolog related
-*.pl~
-*.plt
-*.qlf
-
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-node_modules/
-venv/
-.venv/
-.env
+# Environment files
 .env.local
-.env.*
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
+# Editor/IDE files
 .vscode/
-.idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Cache directories
-.mypy_cache/
-.pytest_cache/
+# GitHub workflows (if they contain sensitive info, though typically these should be versioned)
+# Note: The .github/workflows files are typically meant to be versioned, so only ignoring if they contain sensitive data
+*.yml.swp
+*.yaml.swp
 ```
