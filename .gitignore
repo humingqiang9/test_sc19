@@ -1,21 +1,7 @@
 ```
-# Environment files
-.env
-.env.local
-.env.*
-
-# Temporary/backup files
-*.tmp
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Backup/config files with dates
-*$(date*
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+sort_array
 ```
