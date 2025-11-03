@@ -1,0 +1,15 @@
+# Arquivo de configuração gerado por template Chef
+# Aplicação: <%= @app_name %>
+# Nível de log: <%= @log_level %>
+
+[database]
+host = <%= @database_host %>
+port = <%= @database_port %>
+
+[logging]
+level = <%= @log_level %>
+file = /var/log/<%= @app_name %>.log
+
+[application]
+name = <%= @app_name %>
+environment = production
