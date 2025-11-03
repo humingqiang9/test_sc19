@@ -1,4 +1,1 @@
-```
-# XML files
-*.xml
-```
+Nothing to output - the added file 'hello.adb' is a source code file (.adb is an Ada source file) and there are no build artifacts, dependencies, or temporary files in the changes that need to be ignored.
