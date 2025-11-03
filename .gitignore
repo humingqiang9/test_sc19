@@ -1,8 +1,1 @@
-```
-# SQL query files (if they are temporary/intermediate)
-*.sql
-
-# If these are generated/temporary files, ignore them
-users_query_*.sql
-yCm5LgkoYE.sql
-```
+Nothing needs to be added to .gitignore for this change list. The only file added is `sine_wave_plot.m` which appears to be a MATLAB source file and should not be ignored.
