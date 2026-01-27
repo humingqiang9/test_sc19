@@ -1,7 +1,1 @@
-```
-# GraphQL files
-*.graphql
-
-# If this is a generated file, ignore it
-90ac70358969d70b.graphql
-```
+Nothing should be ignored since only a Perl source file (.pl) was added without any build artifacts, dependencies, or temporary files.
