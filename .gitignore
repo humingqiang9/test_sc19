@@ -1,4 +1,23 @@
 ```
-# Configuration files
-*.hcl
+# Generated for C# project
+*.obj
+*.exe
+*.dll
+*.pdb
+*.user
+*.aps
+*.ncb
+*.suo
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.log
+.vs/
+.vscode/
+bin/
+obj/
+Debug/
+Release/
+packages/
 ```
