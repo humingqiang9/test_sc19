@@ -1,37 +1,26 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-dist/
-build/
-target/
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Elixir/Erlang specific ignores
+*.beam
+*.ez
+ebin/
+_build/
+cover/
+erl_crash.dump
+*.plt
+*.seed
 
 # Dependencies
-node_modules/
-venv/
-.venv/
+deps/
+_build/
+
+# Environment
 .env
 .env.local
 .env.*
-.mypy_cache/
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-*.swo
+erl_crash.dump
 
 # Editors
 .vscode/
@@ -39,31 +28,6 @@ htmlcov/
 *.swp
 *.swo
 
-# System files
+# OS
 .DS_Store
 Thumbs.db
-
-# Common compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-```
