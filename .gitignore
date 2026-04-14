@@ -1,19 +1,15 @@
 ```
-# PowerShell/Script files
-*.ps1
-*.psd1
-*.psm1
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Protobuf generated files
+*.pb.go
+*.pb.java
+*.pb.py
+*.pb.rb
+*.pb.php
+*.pb.cpp
+*.pb.h
+*.pb.cc
+*.pb.c
+*.pb.swift
+*.pb.ts
+*.pb.js
 ```
