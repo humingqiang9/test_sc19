@@ -1,8 +1,16 @@
 ```
-# Temporary shell scripts
-*.sh.swp
-*.sh~
+# Compiled and build artifacts
+*.jsx
 
-# Backup files
-*~
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 ```
