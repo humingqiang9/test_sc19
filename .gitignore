@@ -1,4 +1,10 @@
 ```
-# XML export files
-student_*.xml
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Generated files
+5f076d4b.py
 ```
