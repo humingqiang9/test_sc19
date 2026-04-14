@@ -1,1 +1,17 @@
-Nothing should be ignored - the added files are JavaScript source files (.js) which are source code and should not be ignored.
+```
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.zig-cache
+
+# Dependencies
+.zigmod/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+```
