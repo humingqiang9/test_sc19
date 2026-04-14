@@ -1,0 +1,48 @@
+{
+  "pedido": {
+    "id": 12345,
+    "data": "2024-04-14",
+    "cliente": {
+      "nome": "João Silva",
+      "email": "joao.silva@email.com",
+      "endereco": {
+        "rua": "Rua das Flores",
+        "numero": 123,
+        "cidade": "São Paulo",
+        "estado": "SP",
+        "cep": "01234-567"
+      }
+    },
+    "itens": [
+      {
+        "produto": "Notebook",
+        "quantidade": 1,
+        "preco_unitario": 3500.00,
+        "subtotal": 3500.00
+      },
+      {
+        "produto": "Mouse Sem Fio",
+        "quantidade": 2,
+        "preco_unitario": 50.00,
+        "subtotal": 100.00
+      },
+      {
+        "produto": "Teclado Mecânico",
+        "quantidade": 1,
+        "preco_unitario": 250.00,
+        "subtotal": 250.00
+      }
+    ],
+    "resumo": {
+      "subtotal": 3850.00,
+      "desconto": 50.00,
+      "frete": 25.00,
+      "total": 3825.00
+    },
+    "status": "em_processamento",
+    "forma_pagamento": {
+      "tipo": "cartao_credito",
+      "parcelas": 3
+    }
+  }
+}
