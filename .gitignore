@@ -1,1 +1,4 @@
-Nothing needs to be added to .gitignore for this change list. The only file added is `sine_wave_plot.m` which appears to be a MATLAB source file and should not be ignored.
+```
+__pycache__/
+*.pyc
+```
